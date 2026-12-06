@@ -2,7 +2,7 @@
 
 The website reads JSON files under `content/`. Save a file and refresh the page in `npm run dev` to see the update; rebuild with `npm run build` before publishing static files. All examples below are illustrative; replace them with verified information before using them in production.
 
-Team currently lists six user-provided names in order: Jiayu Liu, Zihui Wang, Hangan Zhou, Lingcheng Kong, Rui Wang, and Baichuan Li. Other profile fields await member information. Publications contains three papers supplied by the user, with metadata checked against their source pages. What We Do and Updates each contain one user-requested example; their `example.org` links are placeholders. The example update also appears in the homepage sidebar.
+Team currently lists six user-provided names in order: Jiayu Liu, Zihui Wang, Hangan Zhou, Lingcheng Kong, Rui Wang, and Baichuan Li. Other profile fields await member information. Publications contains three papers supplied by the user, with metadata checked against their source pages. What We Do introduces UST LabSpace and links to `https://ustlabspace.online/`. Updates is empty (`[]`) until a real announcement is available; the Updates page and homepage sidebar display their empty states.
 
 ## Site introduction
 
@@ -12,7 +12,7 @@ Team currently lists six user-provided names in order: Jiayu Liu, Zihui Wang, Ha
 
 The homepage uses a wide left column and a compact right sidebar on desktop. The left column displays the image followed by the introduction; the sidebar displays the X account card and up to six updates in descending date order. Mobile displays the main column first, followed by the sidebar.
 
-Edit `site.aboutHeading` for the opening line and `site.about` for the introduction. Separate paragraphs with `\n\n` inside the JSON string. The optional `aboutItems` array renders a bullet list; each entry has `title`, `description`, and an optional `link` with `label` and an HTTP(S) `url`. The current LabSpace link uses `https://example.org/` as a placeholder; replace `site.aboutItems[0].link.url` with the real URL when ready. The optional `homeImage` object controls the homepage photograph:
+Edit `site.aboutHeading` for the opening line and `site.about` for the introduction. Separate paragraphs with `\n\n` inside the JSON string. The optional `aboutItems` array renders a bullet list; each entry has `title`, `description`, and an optional `link` with `label` and an HTTP(S) `url`. The LabSpace link in `site.aboutItems[0].link.url` points to `https://ustlabspace.online/`. The optional `homeImage` object controls the homepage photograph:
 
 ```json
 "homeImage": {
